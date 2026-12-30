@@ -1,0 +1,6 @@
+{
+  "name": "ConectaPro",
+  "description": "Plataforma profissional de acesso remoto, suporte técnico, transferência de arquivos, chat em tempo real e gerenciamento centralizado de dispositivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
